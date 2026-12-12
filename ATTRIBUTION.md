@@ -543,6 +543,13 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+
+## PdfCraft email handoff (storytold/pdfcraft#9162)
+
+The 139 new PdfCraft rows across 35 locales were drafted with OpenAI Codex from the
+English source text. They have not been reviewed by native speakers. Each added row
+is listed in the corresponding `drafts/<locale>/pdfcraft.tsv`.
+
 ## Hindi shared catalog additions
 
 Nine rows were added to `locales/hi/common.tsv` from the plain meaning of their English source text.
